@@ -18,3 +18,12 @@ ________________________________________________________
 
 <img align="center" width="200" src="https://media.discordapp.net/attachments/1289532268938924123/1578262554910916679/Untitled116_20261204121130.png?ex=6b138f0b&is=6b123d8b&hm=6cdbe5c6c46eb18487d9c178fb8f0a777d62ec7fe8c117457e8fdfc2940f9c3e&format=webp&quality=lossless&width=465&height=640" />
 
+<div id="header" align="center">  <img src="https://komarev.com/ghpvc/?username=kyutbie&style=flat-square&color=BC5B90&label=gifts" alt=""/>
+
+<details> 
+  
+<summary><sub>titles! thank uu!!</sub></summary>
+<a href="https://github.com/THE-TEMPIST">@THE-TEMPIST</a> <a href="https://github.com/cosplaytown">@cosplaytown</a> <a href="https://github.com/pt-hall-of-media">@pt-hall-of-media</a>
+(tell me if I'm missing anybody!!)  
+</details>
+
