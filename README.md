@@ -1,19 +1,20 @@
-<code style="color : aqua">I heart christmas Riddle</code>
+<code style="color : red">I heart christmas Riddle</code>
 
-<img align="left" width="400" src="https://media.discordapp.net/attachments/1289532268938924123/1578251809271840808/Untitled116_20261202224224.png?ex=6b138509&is=6b123389&hm=4ddbe8b5afaf3b7d7e4a8e0119eb04156ee4348aede6809061b0b8bd1366aca5&format=webp&quality=lossless&width=465&height=640" />
 
-qqqqqqqqq
+<img align="left" width="400" src="https://media.discordapp.net/attachments/1289532268938924123/1578262555271630958/Untitled116_20261204120914.png?ex=6b138f0b&is=6b123d8b&hm=1b2405d58e9a82b136e1b6c55ba66a469621ea770279a9f0af1400b61518e092&format=webp&quality=lossless&width=465&height=640" />
+
+<img align="center" width="300" src="https://cdn.discordapp.com/attachments/1289532268938924123/1578268238922391552/rrrrrr.png?ex=6b139456&is=6b1242d6&hm=77ea2040b98056446ffbce61bb869307eff3c815b50395325209366f5582df0c&" />
+
   <p align="right">
-
-  <details> 
+    
+ <details> 
   
 <summary><sub>merry christmas</sub></summary>
-pls I hate coding umm
-- no dni I block freely
- - happily taken
- - genderfluid n bisexual
- - 13+
- - 18+ dniuf
- - jakesinglehotdemon
-  
+CALLL MEEE ASPEN/ASTORI !!!!!!!!!! I'm 13+ and I'm genderfluid(+ bisexual), I lowk don't have any dni other then being 18+(uf) and weirdos,
+ummmm  free to c+h unless otherwise(dniucf, dni, dni etc), feel free to ask me to flw u lalalozz and umm ask4socials okajiii!! BMF!!
 </details>
+
+________________________________________________________
+
+<img align="center" width="200" src="https://media.discordapp.net/attachments/1289532268938924123/1578262554910916679/Untitled116_20261204121130.png?ex=6b138f0b&is=6b123d8b&hm=6cdbe5c6c46eb18487d9c178fb8f0a777d62ec7fe8c117457e8fdfc2940f9c3e&format=webp&quality=lossless&width=465&height=640" />
+
