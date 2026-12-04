@@ -1,5 +1,8 @@
-<p align="left"> <img src="https://media.discordapp.net/attachments/1289532268938924123/1577701779465044180/8d55b332-622a-4438-940f-104a739d1000.png?ex=6b1184c8&is=6b103348&hm=388b23861990a16fab89b0b591c500bdcf6985f0e2be9cc45a573fba40f6f65e&format=webp&quality=lossless&width=465&height=640" width="350" height="500" /> </p> <p align="right">
-  bruh this stupid PHAT RIDDLE
+<code style="color : aqua">I heart christmas Riddle</code>
+
+<img align="left" width="400" src="https://media.discordapp.net/attachments/1289532268938924123/1578251809271840808/Untitled116_20261202224224.png?ex=6b138509&is=6b123389&hm=4ddbe8b5afaf3b7d7e4a8e0119eb04156ee4348aede6809061b0b8bd1366aca5&format=webp&quality=lossless&width=465&height=640" />
+
+qqqqqqqqq
   <p align="right">
 
   <details> 
@@ -7,10 +10,10 @@
 <summary><sub>merry christmas</sub></summary>
 pls I hate coding umm
 - no dni I block freely
-- genderfluid n bisexual
-- happily taken
-- 13+
-- 18+ dniuf
-- jake/single/hot/demon
+ - happily taken
+ - genderfluid n bisexual
+ - 13+
+ - 18+ dniuf
+ - jakesinglehotdemon
   
 </details>
