@@ -10,7 +10,7 @@
  <details> 
   
 <summary><sub>merry christmas</sub></summary>
-𝓐spen₀₁ / 𝓐stori₀₂ㅤ⋆ 13+̲ㅤdniuf 18+, dni weirdosㅤother then dat bmfㅤ⋆ ask4socialㅤ⋆ sp2(w1)96ㅤ⋆ mostly seen with <a href="https://github.com/Avery1sThere">@Avery</a> or <a href="https://github.com/etertnityleaf">@husband<3 </a>ㅤ⋆ 𝙩𝙖𝙠𝙚𝙣ㅤ⋆ don't call me slurs or insults(unless jokingly)
+𝓐spen₀₁ / 𝓐stori₀₂ㅤ⋆ 13+̲ㅤdniuf 18+, dni weirdosㅤother then dat bmfㅤ⋆ ask4socialㅤ⋆ sp2(w1)96ㅤ⋆ mostly seen with <a href="https://github.com/Avery1sThere">@Avery</a> or <a href="https://github.com/eternityleaf">@husband<3 </a>ㅤ⋆ 𝙩𝙖𝙠𝙚𝙣ㅤ⋆ don't call me slurs or insults(unless jokingly)
 </details>
 
 ________________________________________________________
