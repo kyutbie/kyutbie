@@ -10,8 +10,7 @@
  <details> 
   
 <summary><sub>merry christmas</sub></summary>
-CALLL MEEE ASPEN/ASTORI !!!!!!!!!! I'm 13+ and I'm genderfluid(+ bisexual), I lowk don't have any dni other then being 18+(uf) and weirdos,
-ummmm  free to c+h unless otherwise(dniucf, dni, dni etc), feel free to ask me to flw u lalalozz and umm ask4socials okajiii!! BMF!!
+𝓐spen₀₁ / 𝓐stori₀₂ㅤ⋆ 13+̲ㅤdniuf 18+, dni weirdosㅤother then dat bmfㅤ⋆ ask4socialㅤ⋆ sp2(w1)96ㅤ⋆ mostly seen with <a href="https://github.com/Avery1sThere">@Avery</a> or <a href="https://github.com/etertnityleaf">@husband<3 </a>ㅤ⋆ 𝙩𝙖𝙠𝙚𝙣ㅤ⋆ don't call me slurs or insults(unless jokingly)
 </details>
 
 ________________________________________________________
@@ -30,4 +29,3 @@ ________________________________________________________
 <a href="https://github.com/THE-TEMPIST">@THE-TEMPIST</a> <a href="https://github.com/cosplaytown">@cosplaytown</a> <a href="https://github.com/pt-hall-of-media">@pt-hall-of-media</a>
 (tell me if I'm missing anybody!!)  
 </details>
-
