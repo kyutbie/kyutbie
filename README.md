@@ -19,9 +19,11 @@ ________________________________________________________
 
 <p align="right">
 
-<div id="header" align="center">  <img src="https://komarev.com/ghpvc/?username=kyutbie&style=flat-square&color=BC5B90&label=gifts" alt=""/>
+<div id="header" align="center"> <img src="https://komarev.com/ghpvc/?username=kyutbie&style=flat-square&color=BC5B90&label=gifts" alt=""/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Playfair+display&weight=300&size=21&duration=2000&pause=1000&color=AE3764&width=435&lines=Christmas+is+here%2C;bringing+good+cheer)](https://git.io/typing-svg)
+
+</p>
 
 <details> 
   
