@@ -26,6 +26,6 @@ ________________________________________________________
 <details> 
   
 <summary><sub>titles! thank uu!!</sub></summary>
-<a href="https://github.com/THE-TEMPIST">@THE-TEMPIST</a> <a href="https://github.com/cosplaytown">@cosplaytown</a> <a href="https://github.com/pt-hall-of-media">@pt-hall-of-media</a>
+<a href="https://github.com/THE-TEMPIST">@THE-TEMPIST</a> <a href="https://github.com/cosplaytown">@cosplaytown</a> <a href="https://github.com/pt-hall-of-media">@pt-hall-of-media</a> <a href="https://github.com/PT-OF-CHRISTMAS">@PT-OF-CHRISTMAS</a>
 (tell me if I'm missing anybody!!)  
 </details>
